@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brandkita</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=menu">
+</head>
+
+<body class="font-sans text-gray-800 bg-gray-100">
+
+<!-- NAVBAR -->
+<header class="sticky top-0 z-50 backdrop-blur bg-slate-900/90">
+  <nav class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4 text-white">
+
+    <div class="text-2xl font-bold tracking-wide">Brandkita</div>
+
+    <button id="menu-btn" class="md:hidden">
+      <span class="material-symbols-outlined">menu</span>
+    </button>
+
+    <!-- MENU DESKTOP -->
+    <ul class="hidden md:flex gap-6">
+      <li><a href="#hero" class="hover:text-blue-400">Home</a></li>
+      <li><a href="#about" class="hover:text-blue-400">About</a></li>
+      <li><a href="#portfolio" class="hover:text-blue-400">Portofolio</a></li>
+      <li><a href="#contact" class="hover:text-blue-400">Kontak</a></li>
+      <li><a href="login.html" class="hover:text-blue-400">login sekarang</a></li>
+    </ul>
+
+  </nav>
+
+  <!-- MENU MOBILE -->
+  <div id="menu" class="hidden md:hidden bg-slate-800 px-6 pb-4 text-white">
+    <ul class="flex flex-col gap-4 text-right">
+      <li><a href="#hero" class="hover:text-blue-400">Home</a></li>
+      <li><a href="#about" class="hover:text-blue-400">About</a></li>
+      <li><a href="#portfolio" class="hover:text-blue-400">Portofolio</a></li>
+      <li><a href="login.html" class="hover:text-blue-400">login sekarang</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- HERO -->
+<section
+  id="hero"
+  class="relative h-[85vh] bg-[url('img/hero_section.jpg')] bg-cover bg-center flex items-center justify-center"
+>
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <div class="relative text-center px-4 max-w-3xl">
+    <h1 class="text-4xl md:text-6xl font-extrabold text-white mb-6 leading-tight"><br>
+      Halo, Saya</br> <span class="text-blue-400">Muhammad RAVI NAUFAL</span>
+    </h1>
+    <p class="text-gray-200 text-lg mb-8">
+      Siswa SMK Kosgoro yang tertarik pada Web Development & UI/UX Design
+    </p>
+    <div class="flex flex-col items-center gap-4">
+      <a href="#about"
+        class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-semibold transition">
+        Tentang Saya
+    </a>
+    <!-- STATS -->
+<div class="mt-10 flex justify-center gap-8 text-center text-white">
+  <div>
+    <h3 class="text-3xl font-bold text-blue-400 justify-center">50+</h3>
+    <p class="text-sm text-gray-300">Project Selesai</p>
+  </div>
+  <div>
+    <h3 class="text-3xl font-bold text-blue-400 justify-center">10+</h3>
+    <p class="text-sm text-gray-300">Klien</p>
+  </div>
+  <div>
+    <h3 class="text-3xl font-bold text-blue-400 justify-center">3+</h3>
+    <p class="text-sm text-gray-300">Tahun Belajar</p>
+  </div>
+</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <h2 class="text-3xl font-bold mb-4">About Us</h2>
+      <span class="text-gray-600 mb-4">
+        Saya adalah seorang pelajar Rekayasa Perangkat Lunak (RPL) kelas XI di SMK Kosgoro Bogor yang memiliki minat besar dalam pengembangan website.
+        Saya fokus mempelajari pembuatan website yang modern, responsif, dan fungsional, serta terus mengembangkan kemampuan di bidang frontend dan backend web development.
+      </span>
+      <span="text-gray-600">
+        Melalui portofolio ini, saya menampilkan berbagai proyek dan proses belajar saya dalam dunia teknologi digital.
+      </span>
+    </div>
+
+    <div class="bg-gray-100 p-6 rounded-lg shadow">
+      <h3 class="text-xl font-semibold mb-2">Visi Kami</h3>
+      <span class="text-gray-600">
+        Menjadi web developer profesional yang mampu menciptakan solusi digital kreatif dan bermanfaat, serta siap bersaing di dunia industri teknologi.
+      </span>
+    </div>
+  </div>
+</section>
+
+<!-- PORTOFOLIO -->
+<section id="portfolio" class="px-6 py-16 bg-gray-100">
+    <h2 class="text-3xl font-bold text-center mb-10">Portofolio Kami</h2>
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="bg-white rounded-xl shadow overflow-hidden trasition hover:shadow-xl hover:-translate-y-1">
+        <img src="img/hero_section.jpg" alt="Company Profile Website" class="w-full h-45 object-cover">
+
+        <!-- tabel 1 -->
+        <div class="p-6">
+          <h3 class="text-xl font-semibold mb-2">Company Profile Website</h3>
+          <p class="text-gray-600 mb-3">Website profile perusahaan yang menampilkan informasi lengkap tentang bisnis anda.</p>
+          <p class="text-sm text-gray-600">
+            Tech :
+            <span 
+            class="inline-flex items-center rounded-md bg-red-400/10 px-2 py-1 text-xs font-medium text-red-400 inset-ring inset-ring-red-400/20">HTMl</span>
+            <span 
+            class="inline-flex items-center rounded-md bg-yellow-400/10 px-2 py-1 text-xs font-medium text-yellow-500 inset-ring inset-ring-yellow-400/20">Tailwind</span>
+            <span 
+            class="inline-flex items-center rounded-md bg-green-400/10 px-2 py-1 text-xs font-medium text-green-400 inset-ring inset-ring-green-500/20">CSS</span>
+          </p>
+        </div>
+      </div>
+
+       <!-- tabel 2 -->
+      <div class="bg-white rounded-xl shadow overflow-hidden trasition hover:shadow-xl hover:-translate-y-1">
+        <img src="img/hero_section.jpg" alt="Company Profile Website" class="w-full h-45 object-cover">
+
+        <div class="p-6">
+          <h3 class="text-xl font-semibold mb-2">Company Profile Website</h3>
+          <p class="text-gray-600 mb-3">Website profile perusahaan yang menampilkan informasi lengkap tentang bisnis anda.</p>
+          <p class="text-sm text-gray-600">
+            Tech :
+            <span 
+            class="inline-flex items-center rounded-md bg-red-400/10 px-2 py-1 text-xs font-medium text-red-400 inset-ring inset-ring-red-400/20">HTMl</span>
+            <span 
+            class="inline-flex items-center rounded-md bg-yellow-400/10 px-2 py-1 text-xs font-medium text-yellow-500 inset-ring inset-ring-yellow-400/20">Tailwind</span>
+            <span 
+            class="inline-flex items-center rounded-md bg-green-400/10 px-2 py-1 text-xs font-medium text-green-400 inset-ring inset-ring-green-500/20">CSS</span>
+          </p>
+        </div>
+      </div>
+
+       <!-- tabel 3 -->
+      <div class="bg-white rounded-xl shadow overflow-hidden trasition hover:shadow-xl hover:-translate-y-1">
+        <img src="img/hero_section.jpg" alt="Company Profile Website" class="w-full h-45 object-cover">
+
+        <div class="p-6">
+          <h3 class="text-xl font-semibold mb-2">Company Profile Website</h3>
+          <p class="text-gray-600 mb-3">Website profile perusahaan yang menampilkan informasi lengkap tentang bisnis anda.</p>
+          <p class="text-sm text-gray-600">
+            Tech :
+            <span 
+            class="inline-flex items-center rounded-md bg-red-400/10 px-2 py-1 text-xs font-medium text-red-400 inset-ring inset-ring-red-400/20">HTMl</span>
+            <span 
+            class="inline-flex items-center rounded-md bg-yellow-400/10 px-2 py-1 text-xs font-medium text-yellow-500 inset-ring inset-ring-yellow-400/20">Tailwind</span>
+            <span 
+            class="inline-flex items-center rounded-md bg-green-400/10 px-2 py-1 text-xs font-medium text-green-400 inset-ring inset-ring-green-500/20">CSS</span>
+          </p>
+        </div>
+      </div>
+    </div>
+</section>
+
+<!-- KONTAK -->
+<section id="contact" class="px-6 py-16 bg-white">
+    <h2 class="text-3xl font-bold text-center mb-10">Kontak Kami</h2>
+    <form name="nameform" onsubmit="return validateform()" method="post" class="max-w-xl mx-auto bg-gray-100 p-8 rounded-xl shadow space-y-4">
+
+      <input type="nama" name="nama"  id="Nama" placeholder="nama" class="w-full px-4 py-3 rounded-lg
+       border focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200">
+
+      <input type="email" name="email"  id="email" placeholder="Email" class="w-full px-4 py-3 rounded-lg
+       border focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200">
+
+      <textarea name="pesan" rows="4" class="w-full px-4 py-3 rounded-lg
+ border focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200"></textarea>
+
+      <button type="submit" class="w-full bg-blue-600 hover:bg-blue-500 active:bg-blue-700 text-white
+       py-3 rounded-lg font-semibold transition">Kirim Pesan</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-slate-900 text-gray-300 text-center py-8">
+  <p>&copy; 2026 Muhammad Ravi Naufal. All rights reserved.</p>
+</footer>
+
+<script>
+  const btn = document.getElementById('menu-btn');
+  const menu = document.getElementById('menu');
+
+  btn.addEventListener('click', () => {
+    menu.classList.toggle('hidden');
+  });
+</script>
+
+<script>
+    function validateform() {
+     let email =document.forms["nameform"]["email"].value;
+     let nama =document.forms["nameform"]["nama"].value;
+     if (email == ""){
+      alert("email nya nih belum,isi dulu dong");
+      return false; }
+     
+      if (nama == ""){
+      alert("namanya belum mas");
+      return false;}
+    }
+</script>
+<script>
+  document.forms["nameform"].addEventListener("submit", function(e) {
+    if (validateform() === false){
+      e.preventDefault();
+      return;
+    }
+
+    e.preventDefault();
+
+    const nama = document.forms["nameform"]["nama"].value;
+    const email = document.forms["nameform"]["email"].value;
+    const pesan = document.forms["nameform"].querySelector("textarea").value;
+
+    const data = {
+        nama: nama,
+        email: email,
+        pesan: pesan
+    };
+    let listdata = JSON.parse(localStorage.getItem("pesan")) || [];
+    listdata.push(data);
+    localStorage.setItem("pesan",JSON.stringify(listdata));
+
+    document.forms["nameform"].reset();
+  });
+</script>
+
+</script>
+</body>
+</html>
